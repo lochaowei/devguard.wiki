@@ -1,3 +1,6 @@
+<!-- 由 docs/wiki/Quick-Start.md 自動同步（scripts/sync-wiki.ts），請勿在 GitHub Wiki 上直接編輯 -->
+<sub>此頁由 repo 的 [docs/wiki/Quick-Start.md](https://github.com/lochaowei/devguard/blob/main/docs/wiki/Quick-Start.md) 自動同步，請到 repo 修改。</sub>
+
 # 快速開始（Quick Start）
 
 本頁說明如何安裝 `devguard`，並針對 **Python**、**Go**、**TypeScript**、**Java** 四種語言提供從零導入專案、設定三道防線、執行檢查與自動修正的完整步驟。

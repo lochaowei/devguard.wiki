@@ -1,3 +1,6 @@
+<!-- 由 docs/wiki/Project-Declaration.md 自動同步（scripts/sync-wiki.ts），請勿在 GitHub Wiki 上直接編輯 -->
+<sub>此頁由 repo 的 [docs/wiki/Project-Declaration.md](https://github.com/lochaowei/devguard/blob/main/docs/wiki/Project-Declaration.md) 自動同步，請到 repo 修改。</sub>
+
 # 專案宣告（`.devguard.yaml`）
 
 每個專案在 repo 根目錄放置一份 `.devguard.yaml` 作為**專案宣告（Project Declaration）**。專案實際生效的標準為：

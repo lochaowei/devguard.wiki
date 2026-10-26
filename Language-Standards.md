@@ -1,3 +1,6 @@
+<!-- 由 docs/wiki/Language-Standards.md 自動同步（scripts/sync-wiki.ts），請勿在 GitHub Wiki 上直接編輯 -->
+<sub>此頁由 repo 的 [docs/wiki/Language-Standards.md](https://github.com/lochaowei/devguard/blob/main/docs/wiki/Language-Standards.md) 自動同步，請到 repo 修改。</sub>
+
 # 各語言預設標準（`team@1.0.0`）與檢查對照表
 
 本文整理內建預設標準 `team@1.0.0`（定義於 [`src/standard/team-1.0.0.ts`](https://github.com/lochaowei/devguard/blob/main/src/standard/team-1.0.0.ts)）在四種語言中的預設值、設定檢查項目、程式碼檢查執行方式，以及 `--full` 測試與覆蓋率檢查邏輯。

@@ -1,3 +1,4 @@
+<!-- 由 docs/wiki/_Sidebar.md 自動同步（scripts/sync-wiki.ts），請勿在 GitHub Wiki 上直接編輯 -->
 ### devguard Wiki
 
 - [首頁 (Home)](Home)

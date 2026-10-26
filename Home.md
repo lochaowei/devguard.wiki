@@ -1,3 +1,6 @@
+<!-- 由 docs/wiki/Home.md 自動同步（scripts/sync-wiki.ts），請勿在 GitHub Wiki 上直接編輯 -->
+<sub>此頁由 repo 的 [docs/wiki/Home.md](https://github.com/lochaowei/devguard/blob/main/docs/wiki/Home.md) 自動同步，請到 repo 修改。</sub>
+
 # devguard Wiki
 
 歡迎來到 **devguard** 使用與開發說明文件。

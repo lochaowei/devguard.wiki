@@ -1,3 +1,6 @@
+<!-- 由 docs/wiki/Development-and-Roadmap.md 自動同步（scripts/sync-wiki.ts），請勿在 GitHub Wiki 上直接編輯 -->
+<sub>此頁由 repo 的 [docs/wiki/Development-and-Roadmap.md](https://github.com/lochaowei/devguard/blob/main/docs/wiki/Development-and-Roadmap.md) 自動同步，請到 repo 修改。</sub>
+
 # 開發指南與實作路線圖
 
 ## 本機開發環境需求
