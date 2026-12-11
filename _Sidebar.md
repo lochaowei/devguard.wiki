@@ -12,6 +12,7 @@
 - [install](Command-install)
 - [check](Command-check)
 - [fix](Command-fix)
+- [baseline](Command-baseline)
 - [doctor](Command-doctor)
 - [hook](Command-hook)
 - [standard upgrade](Command-standard-upgrade)
